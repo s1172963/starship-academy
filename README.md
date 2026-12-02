@@ -3,7 +3,8 @@
 A browser-based, Scratch-style block programming platform for lower-secondary STEM and computational thinking.
 
 **Play here:** https://s1172963.github.io/starship-academy/  
-**Entry page:** `starship.html`
+**Entry page:** `starship.html`  
+**Full source code:** https://github.com/s1172963/starship-academy/tree/source
 
 Students drag combat blocks into a script area and press **Run**. A custom interpreter turns the block program into Phaser game commands, and Thor fights an NPC opponent, Doctor Doom. A short launch and cabin cinematic establishes the scenario, while the larger fighting stage and HUD make the result of each program visible.
 
